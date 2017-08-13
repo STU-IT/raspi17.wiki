@@ -2,7 +2,9 @@
 
 ![https://upload.wikimedia.org/wikipedia/commons/e/e6/Raspberry-Pi-3-Flat-Top.jpg](/images/Raspberry-Pi-3-Flat-Top.jpg)
 
-!(https://upload.wikimedia.org/wikipedia/commons/e/e4/RaspberryPi_3B.svg)
+![https://upload.wikimedia.org/wikipedia/commons/e/e4/RaspberryPi_3B.svg](/images/RaspberryPi_3B.svg)
+
+![](https://upload.wikimedia.org/wikipedia/commons/e/e4/RaspberryPi_3B.svg)
 
 ### Links:
 + (https://da.wikipedia.org/wiki/Raspberry_Pi)
