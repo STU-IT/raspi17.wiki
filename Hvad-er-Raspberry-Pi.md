@@ -1,6 +1,7 @@
 ### Layout
 
 !(https://upload.wikimedia.org/wikipedia/commons/e/e6/Raspberry-Pi-3-Flat-Top.jpg)
+
 !(https://upload.wikimedia.org/wikipedia/commons/e/e4/RaspberryPi_3B.svg)
 
 ### Links:
