@@ -1,6 +1,6 @@
 # Raspbian med Noobs
 Første gang du starter er det smart at starte med Raspbian, og at starte Raspbian med Noobs.
-Se vejledningen her:
+[Se vejledningen](https://www.raspberrypi.org/help/videos/#noobs-setup)
 
 # SD kortet
 ## Images
