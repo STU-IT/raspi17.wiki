@@ -17,3 +17,13 @@ Jeg er synes godt om disse svar:
 + wifi og ssh (https://caffinc.github.io/2016/12/raspberry-pi-3-headless/)
 + rdp? Any one?
 
+# På din bærbare
+For at koble op på din Raspberry Pi, fra en windows computer eller andet, skal du bruge nogen programmer der kan snakke med de to protokoller nævnt her over, ssh og vnc.
++ til ssh: 
+  - [putty](http://www.putty.org/)
+  - eller noget andet (se google)
++ til vnc, 
+  - enten [realVNC]()
+  - eller [realVNC som chrome extension]
+  - eller en anden vnc'er (se google)
+
