@@ -23,7 +23,7 @@ For at koble op på din Raspberry Pi, fra en windows computer eller andet, skal 
   - [putty](http://www.putty.org/)
   - eller noget andet (se google)
 + til vnc, 
-  - enten [realVNC]()
-  - eller [realVNC som chrome extension]
+  - enten [realVNC](https://www.realvnc.com/)
+  - eller [realVNC som chrome extension](https://chrome.google.com/webstore/detail/vnc%C2%AE-viewer-for-google-ch/iabmpiboiopbgfabjmgeedhcmjenhbla/related)
   - eller en anden vnc'er (se google)
 
