@@ -50,9 +50,33 @@ mkdir mygames
 ```
 
 ## `rmdir`
+Fjern en mappe med `rmdir`.
+```
+rmdir mygames
+```
+
 ## `rm`
+Fjern en, eller flere, filer med `rm`.
+```
+rm mitDokument.txt
+```
+
 ## `mv`
+Flyt eller omdøb en fil med `mv`.
+```
+mv mitDokument.txt undermappe/mitDokument.txt
+```
+flytter dokumentet til undermappen.
+```
+mv mitDokument.txt ugerapport.txt
+```
+omdøber `mitDokument.txt` til `ugerapport.txt`
+
 ## `man`
+Læs manualsider om kommandoer
+```
+man mkdir
+```
 
 # `nano`
 `nano` er en lille editor til at bruge i konsolvinduet.
