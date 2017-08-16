@@ -57,7 +57,17 @@ Se moduser.
 
 chmod
 chown
-adduser
-moduser
+
+## `adduser`
+Nye brugere kan oprettes med `adduser svend`, som opretter brugeren svend.
+
+Man promptes for svends password.
+
+## `moduser`
+Med `moduser` kan man ændre bruger indstillinger. F.eks. til føje en brugeren til en gruppe:
+```
+sudo moduser -aG sudo soren
+```
+dette tilføjer (adder) brugeren `soren` til gruppen `sudo`
 
 [[apt-get]]
