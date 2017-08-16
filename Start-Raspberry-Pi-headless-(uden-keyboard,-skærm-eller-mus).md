@@ -15,7 +15,7 @@ Søg f.eks [how to enable ssh on raspberry pi without keyboard](https://www.goog
 Jeg er synes godt om disse svar:
 + ssh (https://hackernoon.com/raspberry-pi-headless-install-462ccabd75d0)
 + wifi og ssh (https://caffinc.github.io/2016/12/raspberry-pi-3-headless/)
-+ rdp? Any one?
++ rdp? Anyone?
 
 # På din bærbare
 For at koble op på din Raspberry Pi, fra en windows computer eller andet, skal du bruge nogen programmer der kan snakke med de to protokoller nævnt her over, ssh og vnc.
