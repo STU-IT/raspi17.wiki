@@ -12,7 +12,7 @@ chmod
 chown
 adduser
 moduser
-[[apt-get]]
+apt-get
 
 # Piletaster
 ## Kommando Historik
@@ -43,11 +43,19 @@ Hvis du efterfølger `ls` med et navn på en mappe, en sti, f.eks. `ls /etc`, s�
 
 Du kan både skrive relative stier, f.eks. `cd undermappe` og `cd ..`, eller absolutte stier f.eks. `cd /etc`.
 
-mkdir
-rmdir
-rm
-mv
-man
+## mkdir
+## rmdir
+## rm
+## mv
+## man
+
+# `nano`
+`nano` er en lille editor til at bruge i konsolvinduet.
+```
+nano /etc/hostname
+```
+Åbner `/etc/hostname` i editoren.
+Husk du skal have rettigheder til at skrive i filen, for at gemme den. Ellers brug `sudo`.
 
 ## `sudo`
 Tillader at man udfører kommandoer som `root`.
@@ -55,8 +63,8 @@ Tillader at man udfører kommandoer som `root`.
 For at bruge `sudo`, skal man være medlem af gruppen `sudo`.
 Se moduser.
 
-chmod
-chown
+##chmod
+##chown
 
 ## `adduser`
 Nye brugere kan oprettes med `adduser svend`, som opretter brugeren svend.
@@ -70,4 +78,6 @@ sudo moduser -aG sudo soren
 ```
 dette tilføjer (adder) brugeren `soren` til gruppen `sudo`
 
-[[apt-get]]
+
+
+## apt-get
