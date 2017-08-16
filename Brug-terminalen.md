@@ -1,3 +1,4 @@
+
 #### Indhold
 [Piletaster og `tab`](#Piletaster)
 [`ls`](#ls)
@@ -86,14 +87,16 @@ mv mitDokument.txt ugerapport.txt
 ```
 omdøber `mitDokument.txt` til `ugerapport.txt`
 
-<a name="man">
+<a name="man"/>
+
 ## `man`
 Læs manualsider om kommandoer
 ```
 man mkdir
 ```
 
-<a name="nano">
+<a name="nano"/>
+
 # `nano`
 `nano` er en lille editor til at bruge i konsolvinduet.
 ```
@@ -102,7 +105,8 @@ nano /etc/hostname
 Åbner `/etc/hostname` i editoren.
 Husk du skal have rettigheder til at skrive i filen, for at gemme den. Ellers brug `sudo`.
 
-<a name="sudo">
+<a name="sudo"/>
+
 ## `sudo`
 Tillader at man udfører kommandoer som `root`.
 Man skriver `sudo ` foran kommandoen:
@@ -113,19 +117,23 @@ sudo adduser bent
 For at bruge `sudo`, skal man være medlem af gruppen `sudo`.
 Se moduser.
 
-<a name="chmod">
+<a name="chmod"/>
+
 ## `chmod`
 
-<a name="chown">
+<a name="chown"/>
+
 ## `chown`
 
-<a name="adduser">
+<a name="adduser"/>
+
 ## `adduser`
 Nye brugere kan oprettes med `adduser svend`, som opretter brugeren svend.
 
 Man promptes for svends password.
 
-<a name="moduser">
+<a name="moduser"/>
+
 ## `moduser`
 Med `moduser` kan man ændre bruger indstillinger. F.eks. til føje en brugeren til en gruppe:
 ```
@@ -134,5 +142,6 @@ sudo moduser -aG sudo soren
 dette tilføjer (adder) brugeren `soren` til gruppen `sudo`
 
 
-<a name="apt-get">
+<a name="apt-get"/>
+
 ## apt-get
