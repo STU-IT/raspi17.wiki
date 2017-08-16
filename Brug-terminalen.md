@@ -1,7 +1,7 @@
 
 #### Indhold
-[Piletaster og `tab`](#Piletaster)
-[`ls`](#ls)
+[Piletaster og tab](#Piletaster)
+[ls](#ls)
 [cd](#cd)
 [mkdir](#mkdir)
 [rmdir](#rmdir)
