@@ -1,3 +1,19 @@
+#### Indhold
+Piletaster og `tab`
+`ls`
+cd
+mkdir
+rmdir
+rm
+mv
+man
+sudo
+chmod
+chown
+adduser
+moduser
+[[apt-get]]
+
 # Piletaster
 ## Kommando Historik
 I terminalen kan du få dine seneste kommandoer frem igen ved at trykke på 
@@ -26,4 +42,4 @@ chmod
 chown
 adduser
 moduser
-apt-get
+[[apt-get]]
