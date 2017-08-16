@@ -4,7 +4,8 @@
   - [plex medie center](https://medium.com/@danielabdilla/home-media-server-using-raspberry-pi-plex-d44e2c6ed292)
   - ...
 ### NAS
-  - ...   
+  - [Open Media Valt](https://www.openmediavault.org/)
+    +  [Vejledning](https://thepi.io/how-to-use-your-raspberry-pi-as-a-nas-box/)   
 ### Videowall
   - ...
 ### Smart Access point / router
