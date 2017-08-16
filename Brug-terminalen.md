@@ -15,6 +15,7 @@
 [apt-get](#apt-get)
 
 <a name="Piletaster"/>
+
 # Piletaster
 ## Kommando Historik
 I terminalen kan du få dine seneste kommandoer frem igen ved at trykke på 
@@ -32,7 +33,8 @@ Generelt kan man mange steder færdiggøre (to complete) en del af en kommando, 
 Hvis man mangler resten af en kommando, resten af et filnavn, eller en parameter til en kommando.
 Hvis du f.eks. starter en kommando med `apt-get` og derefter taster tab to gange, vises en liste med alle de underkommandoer  der er til apt-get. `Install` er den vi bruger mest, så hvis du nu taster `i` og derefter tab, indsættes `nstall` automatisk så hele kommandoen nu er `apt-get install`. 
 
-<a name="ls">
+<a name="ls"/>
+
 ## `ls`
 `ls`udskriver en liste af indholdet af en mappe.
 
@@ -40,34 +42,39 @@ Hvis du ikke skriver andet, så er det den mappe du står i.
 
 Hvis du efterfølger `ls` med et navn på en mappe, en sti, f.eks. `ls /etc`, så udskrives indholdet af den mappe.
 
-<a name="cd">
+<a name="cd"/>
+
 ## `cd`
 `cd`, _change directory_, skifter hvilket bibliotek du står i. 
 
 Du kan både skrive relative stier, f.eks. `cd undermappe` og `cd ..`, eller absolutte stier f.eks. `cd /etc`.
 
-<a name="mkdir">
+<a name="mkdir"/>
+
 ## `mkdir`
 Man laver nye mapper (på engelsk: directories), med `mkdir`.
 ```
 mkdir mygames
 ```
 
-<a name="rmdir">
+<a name="rmdir"/>
+
 ## `rmdir`
 Fjern en mappe med `rmdir`.
 ```
 rmdir mygames
 ```
 
-<a name="rm">
+<a name="rm"/>
+
 ## `rm`
 Fjern en, eller flere, filer med `rm`.
 ```
 rm mitDokument.txt
 ```
 
-<a name="mv">
+<a name="mv"/>
+
 ## `mv`
 Flyt eller omdøb en fil med `mv`.
 ```
