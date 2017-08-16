@@ -32,7 +32,17 @@ Hvis man mangler resten af en kommando, resten af et filnavn, eller en parameter
 Hvis du f.eks. starter en kommando med `apt-get` og derefter taster tab to gange, vises en liste med alle de underkommandoer  der er til apt-get. `Install` er den vi bruger mest, så hvis du nu taster `i` og derefter tab, indsættes `nstall` automatisk så hele kommandoen nu er `apt-get install`. 
 
 ## `ls`
-cd
+`ls`udskriver en liste af indholdet af en mappe.
+
+Hvis du ikke skriver andet, så er det den mappe du står i.
+
+Hvis du efterfølger `ls` med et navn på en mappe, en sti, f.eks. `ls /etc`, så udskrives indholdet af den mappe.
+
+## `cd`
+`cd`, _change directory_, skifter hvilket bibliotek du står i. 
+
+Du kan både skrive relative stier, f.eks. `cd undermappe` og `cd ..`, eller absolutte stier f.eks. `cd /etc`.
+
 mkdir
 rmdir
 rm
