@@ -48,9 +48,16 @@ rmdir
 rm
 mv
 man
-sudo
+
+## `sudo`
+Tillader at man udfører kommandoer som `root`.
+
+For at bruge `sudo`, skal man være medlem af gruppen `sudo`.
+Se moduser.
+
 chmod
 chown
 adduser
 moduser
+
 [[apt-get]]
