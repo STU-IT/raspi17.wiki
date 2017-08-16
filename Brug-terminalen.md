@@ -9,11 +9,11 @@
 [mv](#mv)  
 [man](#man)  
 [sudo](#sudo)  
-[chmod](#cdmod)
-[chown](#chown)
-[adduser](#adduser)
-[moduser](#moduser)
-[apt-get](#apt-get)
+[chmod](#cdmod)  
+[chown](#chown)  
+[adduser](#adduser)  
+[moduser](#moduser)  
+[apt-get](#apt-get)  
 
 <a name="Piletaster"/>
 
