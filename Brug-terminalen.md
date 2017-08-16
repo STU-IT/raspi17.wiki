@@ -88,6 +88,10 @@ Husk du skal have rettigheder til at skrive i filen, for at gemme den. Ellers br
 
 ## `sudo`
 Tillader at man udfører kommandoer som `root`.
+Man skriver `sudo ` foran kommandoen:
+```
+sudo adduser bent
+```
 
 For at bruge `sudo`, skal man være medlem af gruppen `sudo`.
 Se moduser.
