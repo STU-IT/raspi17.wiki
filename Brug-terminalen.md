@@ -14,3 +14,16 @@ Generelt kan man mange steder færdiggøre (to complete) en del af en kommando, 
 Hvis man mangler resten af en kommando, resten af et filnavn, eller en parameter til en kommando.
 Hvis du f.eks. starter en kommando med `apt-get` og derefter taster tab to gange, vises en liste med alle de underkommandoer  der er til apt-get. `Install` er den vi bruger mest, så hvis du nu taster `i` og derefter tab, indsættes `nstall` automatisk så hele kommandoen nu er `apt-get install`. 
 
+## `ls`
+cd
+mkdir
+rmdir
+rm
+mv
+man
+sudo
+chmod
+chown
+adduser
+moduser
+apt-get
