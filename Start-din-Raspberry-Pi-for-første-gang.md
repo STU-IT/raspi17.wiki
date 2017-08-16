@@ -10,7 +10,7 @@ Når man har downloaded et image med et OS til at køre på RaspberryPi'en, skal
 + The SD Card Organization (https://www.sdcard.org/downloads/formatter_4/index.html)
 + dd 
 
-Vores bærbare Lonovo laptops har et indbygget slot til at læse og skrive på SD kort.
+Vores bærbare Lenovo laptops har et indbygget slot til at læse og skrive på SD kort.
 
 # Andre OS'er
 På [RaspberryPi.org](http://www.RaspberryPi.org) kan man download adskillige Images, med operativsystemer. Men er det alt hvad der findes, eller er der flere? [Google](http://www.google.com) er din ven.
