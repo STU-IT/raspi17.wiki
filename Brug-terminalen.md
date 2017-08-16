@@ -10,4 +10,7 @@ Højre og venstre pil bevæger curseren frem og tilbage på linien, hvor du så 
 Du kan _søge_ i historikken ved at taste CTRL+R, og så taste nogen tegn fra den kommando du søger efter.
 
 ## Tab-completion
-Generelt kan man mange steder færdiggøre (to complete) en dal af en kommando, ved at taste TAB ![tab](https://vignette3.wikia.nocookie.net/uncyclopedia/images/d/d5/Tab_key.jpg/revision/latest?cb=20110507161424&format=original).
+Generelt kan man mange steder færdiggøre (to complete) en del af en kommando, ved at taste TAB ![tab](https://vignette3.wikia.nocookie.net/uncyclopedia/images/d/d5/Tab_key.jpg/revision/latest?cb=20110507161424&format=original).
+Hvis man mangler resten af en kommando, resten af et filnavn, eller en parameter til en kommando.
+Hvis du f.eks. starter en kommando med `apt-get` og derefter taster tab to gange, vises en liste med alle de underkommandoer  der er til apt-get. `Install` er den vi bruger mest, så hvis du nu taster `i` og derefter tab, indsættes `nstall` automatisk så hele kommandoen nu er `apt-get install`. 
+
