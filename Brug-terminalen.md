@@ -43,11 +43,16 @@ Hvis du efterfølger `ls` med et navn på en mappe, en sti, f.eks. `ls /etc`, s�
 
 Du kan både skrive relative stier, f.eks. `cd undermappe` og `cd ..`, eller absolutte stier f.eks. `cd /etc`.
 
-## mkdir
-## rmdir
-## rm
-## mv
-## man
+## `mkdir`
+Man laver nye mapper (på engelsk: directories), med `mkdir`.
+```
+mkdir mygames
+```
+
+## `rmdir`
+## `rm`
+## `mv`
+## `man`
 
 # `nano`
 `nano` er en lille editor til at bruge i konsolvinduet.
@@ -63,8 +68,8 @@ Tillader at man udfører kommandoer som `root`.
 For at bruge `sudo`, skal man være medlem af gruppen `sudo`.
 Se moduser.
 
-##chmod
-##chown
+## `chmod`
+## `chown`
 
 ## `adduser`
 Nye brugere kan oprettes med `adduser svend`, som opretter brugeren svend.
