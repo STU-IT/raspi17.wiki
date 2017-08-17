@@ -11,10 +11,12 @@
 ### Smart Access point / router
   - ...
 ### Systemovervågning
-  - Nagios
+  - [Nagios](https://www.nagios.org/), [google: Nagios raspberry pi](https://www.google.dk/search?q=Nagios+raspberry+pi)
   - Munin
   - ...
 ### Penetration Test
   - kali
   - Goat
-  - HonneyPot
+    + [OWASP WebGoat](http://webappsecmovies.sourceforge.net/webgoat/)
+  - HonneyPot [wikipedia](https://en.wikipedia.org/wiki/Honeypot_(computing))
+    + [Project HoneyPot](https://www.projecthoneypot.org/)
