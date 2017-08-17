@@ -9,3 +9,12 @@
 ### Videowall
   - ...
 ### Smart Access point / router
+  - ...
+### Systemovervågning
+  - Nagios
+  - Munin
+  - ...
+### Penetration Test
+  - kali
+  - Goat
+  - HonneyPot
