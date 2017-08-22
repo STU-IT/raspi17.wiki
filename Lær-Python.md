@@ -3,6 +3,8 @@
   - (https://www.raspberrypi.org/learning/shakespearean-insult-generator/)
   - (https://www.raspberrypi.org/learning/getting-started-with-guis/)
 
+  - (https://www.py4e.com/lessons)
+
 ## Udfordringer
   - (https://pybit.es/pages/challenges.html)
 
