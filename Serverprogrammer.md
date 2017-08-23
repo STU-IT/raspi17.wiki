@@ -9,7 +9,7 @@ På Linux/UNIX (men af og til også på windows) er især Apache og Nginx, popul
 
 ### Apache 
 Apache webserveren, også af og til kaldet _http_ fordi det også er navnet på den protokol der overfører World-wide-web-sider, har været med het fra starten af www, i 1995. 
-I gennem tiden blev der lavet mange rettelser til programmet. Sådan en rettelse kaldes, på engelsk, ofte et `patch`. Efterhånden som programmet blev rettet mange gange blev det til "A pachy server". Sammen trukket: Apache. På deres webside kan man finde en forklaring om at de har stor respekt for det indfødte amerikanske folk Apacheernes mod og stolthed. Men, historien er en anden. (Apacheerne _ER_ seje, ingen tvivl om det.)
+I gennem tiden blev der lavet mange rettelser til programmet. Sådan en rettelse kaldes, på engelsk, ofte et `patch`. Efterhånden som programmet blev rettet mange gange blev det til "A pachy server". Sammentrukket: Apache. På deres webside kan man finde en forklaring om at de har stor respekt for det indfødte amerikanske folk, Apacheernes mod og stolthed. Men, historien er en anden. (Apacheerne _ER_ seje, ingen tvivl om det.)
 
 Apache webserveren har utroligt mange udvidelsesmuligheder, og kan bruges til utroligt mange ting. F.eks kan man få den til at afvikle Python script, der genererer html, som så er en webside. Den kan det samme med php, perl og en række andre scriptsprog.
 
