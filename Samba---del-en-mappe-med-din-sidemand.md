@@ -20,11 +20,17 @@ Enten aftaler du et password, som ikke er særlig hemligt, eller giv ham passwor
    * eller brug `sudo adduser <sidemand>`  
      ![billede af sudo adduser gunni]()
 
-5. Gør mappen til "eget" af sidemandens gruppe
+5. Gør mappen til "ejet" af sidemandens gruppe
 
-   Når du opretter en bruger får en automatisk en gruppe med samme navn
+   Når du opretter en bruger får en automatisk en gruppe med samme navn. Deg kan vi bruge til at give <sidemand> rettigheder, uden at du selv mister dit personlige ejerskab.
+
    ```
    sudo chown :<sidemand>
    ```
+   ![chown i terminal]()
+
 6. sudo chmod
+   
+   ![chmod i terminal]()
+
 7. sudo smbpassword -a <sidemand>
