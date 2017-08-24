@@ -10,6 +10,8 @@ I resten af denne vejledning kalder jeg sidemanden <sidemand>, undtagen hvor han
 2. Lav en mappe et velegnet sted, f.eks. på skrivebordet, til din sidemand, 
 
    kald den f.eks. `<sidemand>s mappe`
+   
+   
 
 3. Højreklik på mappen, og vælg "Delingsindstillinger", og indstil mappen til at være delt.
 4. Opret en lokal linux-bruger til <sidemand>, på dit system. 
@@ -22,7 +24,7 @@ Enten aftaler du et password, som ikke er særlig hemligt, eller giv ham passwor
 
 5. Gør mappen til "ejet" af sidemandens gruppe
 
-   Når du opretter en bruger får en automatisk en gruppe med samme navn. Deg kan vi bruge til at give <sidemand> rettigheder, uden at du selv mister dit personlige ejerskab.
+   Når du opretter en bruger får en automatisk en gruppe med samme navn. Det kan vi bruge til at give <sidemand> rettigheder, uden at du selv mister dit personlige ejerskab.
 
    ```
    sudo chown :<sidemand>
