@@ -12,8 +12,11 @@ I resten af denne vejledning kalder jeg sidemanden <sidemand>, undtagen hvor han
    kald den f.eks. `<sidemand>s mappe`
    
    ![højreklik på skrivebord](https://github.com/STU-IT/raspi17/raw/master/images/Sk%C3%A6rmbillede%20p%C3%A5%202017-08-24%2015-24-38b.png)
+   ![gunni](https://github.com/STU-IT/raspi17/raw/master/images/Sk%C3%A6rmbillede%20p%C3%A5%202017-08-24%2015-27-07.png)
 
 3. Højreklik på mappen, og vælg "Delingsindstillinger", og indstil mappen til at være delt.
+   ![lokalmenu](https://github.com/STU-IT/raspi17/raw/master/images/Sk%C3%A6rmbillede%20p%C3%A5%202017-08-24%2015-44-31b.png)
+   ![delingsskærm](https://github.com/STU-IT/raspi17/raw/master/images/Sk%C3%A6rmbillede%20p%C3%A5%202017-08-24%2015-46-09.png)
 4. Opret en lokal linux-bruger til <sidemand>, på dit system. 
 
 Enten aftaler du et password, som ikke er særlig hemligt, eller giv ham passwordet `kartoffel`.
