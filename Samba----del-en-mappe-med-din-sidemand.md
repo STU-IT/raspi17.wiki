@@ -11,7 +11,7 @@ I resten af denne vejledning kalder jeg sidemanden <sidemand>, undtagen hvor han
 
    kald den f.eks. `<sidemand>s mappe`
    
-   ![højreklik på skrivebord](https://STU-IT/raspi17/images/Skærmbillede på 2017-08-24 15-24-38b.png)
+   ![højreklik på skrivebord]('https://STU-IT/raspi17/images/Skærmbillede på 2017-08-24 15-24-38b.png')
 
 3. Højreklik på mappen, og vælg "Delingsindstillinger", og indstil mappen til at være delt.
 4. Opret en lokal linux-bruger til <sidemand>, på dit system. 
