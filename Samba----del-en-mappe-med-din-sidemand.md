@@ -41,7 +41,11 @@ Enten aftaler du et password, som ikke er særlig hemligt, eller giv ham passwor
 6. Skift rettigheder på mappen
    ```
    sudo chmod o-rwx /home/<dit brugernavn>/Skrivebord/<sidemands>
-   
+   ```
+
    ![chmod i terminal](https://github.com/STU-IT/raspi17/raw/master/images/Sk%C3%A6rmbillede%20p%C3%A5%202017-08-25%2000-38-03b.png)
 
-7. sudo smbpassword -a <sidemand>
+7. Opret <sidemand> som samba-bruger, og giv ham samme password
+   ```
+   sudo smbpassword -a <sidemand>
+   ```
