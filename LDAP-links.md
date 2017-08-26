@@ -9,4 +9,11 @@
 
 #### Users change user passwd
 <https://www.digitalocean.com/community/tutorials/how-to-change-account-passwords-on-an-openldap-server>   
-<https://askubuntu.com/questions/340340/how-to-allow-ldap-user-to-change-password>
+<https://askubuntu.com/questions/340340/how-to-allow-ldap-user-to-change-password>  
+
+#### LDAP og SAMBA
+<https://help.ubuntu.com/lts/serverguide/samba-ldap.html>   
+
+#### LDAP og login
+
+#### Diverse
