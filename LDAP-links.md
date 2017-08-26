@@ -25,3 +25,5 @@
 #### Diverse
 <http://www.welzels.de/blog/projekte/raspberry-pi/low-budget-nas-mit-einem-raspberry-pi/pi-nas-ldap-server/>  
 <https://blog.shichao.io/2015/04/19/setup_openldap_client_server_with_ssh_access_on_ubuntu.html>  
+<http://www.zytrax.com/books/ldap/>  
+
