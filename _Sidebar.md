@@ -1,7 +1,7 @@
 # Uger
 
 ## uge 35
-[[LDAP links]]  
+*  [[LDAP links]]  
 
 ## uge 34
 * [[Opsætning af en Brugermaskine til en grafisk orienteret person]]  
