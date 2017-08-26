@@ -1,12 +1,22 @@
-# Raspi17
+# Uger
 
 ## uge 35
+[[LDAP links]]  
 
 ## uge 34
+* [[Opsætning af en Brugermaskine til en grafisk orienteret person]]  
+* [[Samba: del en mappe med din sidemand]]  
 
 ## uge 33
 * [[Hvad er Raspberry Pi]]  
 * [[Start din Raspberry Pi for første gang]]  
 * [[Brug terminalen]]  
 * [[Start Raspberry Pi headless (uden keyboard, skærm eller mus)]]  
+
+# Emner
+## Python
+* [[Lær Python]] 
+ 
+## ComputerVision
+* [[Billedanalyse med OpenCV]]  
 
