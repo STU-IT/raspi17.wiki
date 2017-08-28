@@ -1,7 +1,8 @@
 # Uger
 
 #### uge 35
-*  [[LDAP links]]  
+(*  [[LDAP links]])  
+*  [[Lær Python]]  
 
 #### uge 34
 * [[Opsætning af en Brugermaskine til en grafisk orienteret person]]  
