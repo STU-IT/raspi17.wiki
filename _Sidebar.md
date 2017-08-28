@@ -1,7 +1,7 @@
 # Uger
 
 #### uge 35
-(*  [[LDAP links]])  
+*  ([[LDAP links]])  
 *  [[Lær Python]]  
 
 #### uge 34
