@@ -13,5 +13,18 @@ cat /etc/passwd
 ```
 Bemærk at der ikke længere er nogen krypterede passwords i filen. Linux og Unix folkene har ændret praksis, pga. disse sårbarheder.  
 Hvis vi kigger i `/etc/shadow` kan vi se at der _stadig er_ krypterede passwords der. Nu dog stærkere krypterede.
- 
+```
+cat /etc/shadow
+```
+duer ikke, fordi det kun er root der har adgang.
+```
+sudo cat /etc/shadow
+```
 
+## Crack med md5
+
+__Shadow__ filen er nu med passwords "krypteret" med md5 algoritmen.
+
+## Opgave
+
+Du skal finde en en python funktion til at generere md5-encoding, og lave en version af `passwdCrack.py`
