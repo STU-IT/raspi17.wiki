@@ -1,7 +1,6 @@
 # Uger
 
-#### uge 35
-*  ([[LDAP links]])  
+#### uge 35 
 *  [[Lær Python]]  
 *  [[Brute force password guessing]]
 
@@ -21,4 +20,7 @@
  
 #### ComputerVision
 * [[Billedanalyse med OpenCV]]  
+
+#### System drift
+*  [[LDAP links]]  
 
