@@ -38,4 +38,28 @@ __Shadow__ filen er, på nuværende linuxer, "krypteret" med sha512 algoritmen.
 
 1. Du skal finde en en python funktion til at generere sha512-encoding, og lave en version af `passwdCrack.py` hvor vi kan knække nutidens passwords.
 Formatet af passwordet i shadowfilen er anderledes, se manualen for pythons crypt library. (find selv siden... med google). Det må være muligt at bruge `<str>.split(<noget>)` til at skille dele ud fra passwordet.
+
+    __psoudokode__
+```
+# crack passwd program
+
+for alle brugere i shadow-filen
+	split linien i (på :)
+		1) bruger navn
+		2) hashet pw m. salt
+	kald funktionen testPass
+		(inden i funktionen testPass)
+		split hash-streng i (på $)
+			1) salt og 
+			2) pw 
+		for alle ord i dictionary (eller reststavnings ordbogen)
+			crypt ordet med salt fra shadow-filen
+			sammenlign pw og crypt
+			hvis ens
+				udskriv match
+				og afbryd funtionen (med return)
+			ellers
+				fortsæt med næste
+```
+
     1. Prøv om du kan bruge vedlagte [ordliste fra Dansk Sprognævn](https://github.com/STU-IT/raspi17/raw/master/Python/RO2012.opslagsord.med.homnr.og.ordklasse.txt). Der er også noget med formatet, her...
