@@ -21,10 +21,12 @@ duer ikke, fordi det kun er root der har adgang.
 sudo cat /etc/shadow
 ```
 
-## Crack med md5
+## Crack med sha512
 
-__Shadow__ filen er nu med passwords "krypteret" med md5 algoritmen.
+__Shadow__ filen er, på nuværende linuxer, "krypteret" med sha512 algoritmen.
 
 ## Opgave
 
-Du skal finde en en python funktion til at generere md5-encoding, og lave en version af `passwdCrack.py`
+1. Du skal finde en en python funktion til at generere sha512-encoding, og lave en version af `passwdCrack.py` hvor vi kan knække nutidens passwords.
+Formatet af passwordet i shadowfilen er anderledes, se manualen for pythons crypt library. (find selv siden... med google). Det må være muligt at bruge `<str>.split(<noget>)` til at skille dele ud fra passwordet.
+  b. Prøv om du kan bruge vedlagte [ordliste fra Dansk Sprognævn](). Der er også noget med formatet, her...
