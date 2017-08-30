@@ -3,6 +3,7 @@
 #### uge 35
 *  ([[LDAP links]])  
 *  [[Lær Python]]  
+*  [[Brute force password guessing]]
 
 #### uge 34
 * [[Opsætning af en Brugermaskine til en grafisk orienteret person]]  
