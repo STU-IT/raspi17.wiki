@@ -12,16 +12,15 @@
 ## Styresystemer: 
 [Hent diverse systemer og værktøjer her](https://raspberrypi.dk/downloads/) 
 
-**Android **
+### Android
 [Sådan installeres Android på Raspberry Pi](https://www.squirrelhosting.co.uk/hosting-blog/hosting-blog-info.php?id=22) 
 
-**Berryboot **
-Berryboot system images 
-http://berryboot.alexgoldcheidt.com/images/ Instruktioner 
-https://youtu.be/BGCeLct5SUg 
+### Berryboot
+[Berryboot system images](http://berryboot.alexgoldcheidt.com/images/)
+[Instruktioner](https://youtu.be/BGCeLct5SUg)
  
-**Windows 3.11** 
-[Sådan installerer du](https://developer-blog.net/en/dosbox-on-your-raspberry-pi-2/)  
+### Windows 3.11
+[Windows 3.11](https://developer-blog.net/en/dosbox-on-your-raspberry-pi-2/)  
 [Hent DOSbox](http://files.abandonia.com/extras/Programs/Windows%203%20for%20DOSBox.rar)
  
 **Photo software**  
