@@ -10,3 +10,6 @@
 
 ## Installation af `pip`
   - (https://www.raspberrypi.org/learning/using-pip-on-windows/)
+
+## Interessante links
+  - <https://www.youtube.com/watch?v=9by46AAqz70&feature=youtu.be>
