@@ -13,3 +13,4 @@
 
 ## Interessante links
   - <https://www.youtube.com/watch?v=9by46AAqz70&feature=youtu.be>
+  - Cheat sheet <https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf>
