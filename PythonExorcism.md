@@ -32,7 +32,8 @@ Læg pathet ind i din `.bashrc` så den også indlæses næste gang du skal brug
 ```
 echo 'export PATH=$HOME/bin:$PATH' >> ~/.bashrc
 ```
-Nu skal du oprette et login på __exorcism.io__ <http://exercism.io/account/key>
+Nu skal du oprette et login på __exorcism.io__ <http://exercism.io/account/key>   
+
 Kopier registreringsnøglen ind her hvor der står `YOUR_API_KEY`:   
 ```
 exercism configure --key=YOUR_API_KEY
@@ -52,5 +53,54 @@ med
 ```
 nano ~/.bashrc
 ```
- 
+Installer python test systemet __pytest__ med `pip`:  
+```
+pip install pytest pytest-cache
+```
+eller, hvis det ikke virker:
+```
+sudo apt install python-pytest
+```
+
 ## Opgaveløsning
+Hent den første opgave med:
+```
+exercism fetch python
+```
+(når du skal hente næste opgave, er det samme kommando)
+
+Skift ned i `~/exorcism/python`
+```
+cd ~/exorcism/python
+```
+
+
+Den første opgave hedder hello-world. Du finder en beskrivelse af den på <http://exercism.io/exercises/python/hello-world/readme>
+eller med kommandoen 
+```
+cat ~/exorcism/python/hello-world/README.md
+```
+Åbn opgaven med 
+```
+idle3 hello-world/hello-world.py &
+```
+(husk & (og-tegn), det gør at vi kan bruge terminalen igen med det samme)  
+
+Python-filen indeholder definitionen af funktionen hello. Den skal ændres så den returnerer "Hello, World!". Det vil sige at man udskifter `pass` med `return 'Hello, World!'.
+
+Kør så testen:  
+```
+py.test hello-world/hello_world.py
+```
+Hvis der er fejl, prøver du at rette dem, hvis den melder succes, med noget i retning af:
+```
+=========================== 1 passed in 1.15 seconds ===========================
+```
+Nå kan vi `submit`-te opgaven, og hente den næste:
+```
+exorcism submit hello-world/hello-world.py
+```
+Og henter næste opgave med:
+```
+exorcism fetch python
+```
