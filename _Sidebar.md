@@ -1,5 +1,8 @@
 # Uger
 
+#### uge 36
+*  [[PythonExercism]]
+
 #### uge 35 
 *  [[Lær Python]]  
 *  [[Brute force password guessing]]
