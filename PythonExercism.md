@@ -1,4 +1,4 @@
-# Python Exorcism
+# Python Exercism
 er en samling af små (og store) øvelser i programmering med python. (Faktisk har de øvelserne til mange sprog...)   
 Hver øvelse har en test det kan afgøre om opgaven er løst rigtigt. Når opgaven er løst kan man `submit`te den til __exorcism__ og få kredit, og den næste opgave.
 Exorcism kræver installation af en del tools, og det er en lidt besværlig procedure, men det kan løses :-)
@@ -28,11 +28,11 @@ mkdir ~/bin
 mv exercism ~/bin/
 export PATH=$HOME/bin:$PATH
 ```
-Læg pathet ind i din `.bashrc` så den også indlæses næste gang du skal bruge __exorcism__:  
+Læg pathet ind i din `.bashrc` så den også indlæses næste gang du skal bruge __exercism__:  
 ```
 echo 'export PATH=$HOME/bin:$PATH' >> ~/.bashrc
 ```
-Nu skal du oprette et login på __exorcism.io__ <http://exercism.io/account/key>   
+Nu skal du oprette et login på __exercism.io__ <http://exercism.io/account/key>   
 
 Kopier registreringsnøglen ind her hvor der står `YOUR_API_KEY`:   
 ```
@@ -69,16 +69,16 @@ exercism fetch python
 ```
 (når du skal hente næste opgave, er det samme kommando)
 
-Skift ned i `~/exorcism/python`
+Skift ned i `~/exercism/python`
 ```
-cd ~/exorcism/python
+cd ~/exercism/python
 ```
 
 
 Den første opgave hedder hello-world. Du finder en beskrivelse af den på <http://exercism.io/exercises/python/hello-world/readme>
 eller med kommandoen 
 ```
-cat ~/exorcism/python/hello-world/README.md
+cat ~/exercism/python/hello-world/README.md
 ```
 Åbn opgaven med 
 ```
@@ -98,9 +98,9 @@ Hvis der er fejl, prøver du at rette dem, hvis den melder succes, med noget i r
 ```
 Nå kan vi `submit`-te opgaven, og hente den næste:
 ```
-exorcism submit hello-world/hello-world.py
+exercism submit hello-world/hello-world.py
 ```
 Og henter næste opgave med:
 ```
-exorcism fetch python
+exercism fetch python
 ```
