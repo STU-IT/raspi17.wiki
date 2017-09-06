@@ -4,7 +4,7 @@
   - (https://www.raspberrypi.org/learning/getting-started-with-guis/)
 
   - (https://www.py4e.com/lessons)
-  - [[PythonExorcism]]
+  - [[PythonExercism]]
 
 ## Udfordringer
   - (https://pybit.es/pages/challenges.html)
