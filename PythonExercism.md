@@ -1,6 +1,6 @@
 # Python Exercism
 er en samling af små (og store) øvelser i programmering med python. (Faktisk har de øvelserne til mange sprog...)   
-Hver øvelse har en test det kan afgøre om opgaven er løst rigtigt. Når opgaven er løst kan man `submit`te den til __exorcism__ og få kredit, og den næste opgave.
+Hver øvelse har en test det kan afgøre om opgaven er løst rigtigt. Når opgaven er løst kan man `submit`-te den til __exercism__ og få kredit, og den næste opgave.
 Exorcism kræver installation af en del tools, og det er en lidt besværlig procedure, men det kan løses :-)
 
 Se mere på <http://exercism.io/languages/python/about>
