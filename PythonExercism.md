@@ -16,11 +16,11 @@ Skift til mappen `Hentet`
 ```
 cd ~/Hentet
 ```
-(eller hedder den måske `~/Download` eller noget andet?)  
+(eller hedder den måske `~/Downloads` eller noget andet?)  
 
 Udpak
 ```
-tar -xzvf exercism-linux-32bit.tgz
+tar -xzvf exercism-linux-arm-v7.tgz
 ```
 Kopier på plads, og lav path til filerne:
 ```
@@ -57,7 +57,7 @@ Installer python test systemet __pytest__ med `pip`:
 ```
 pip install pytest pytest-cache
 ```
-eller, hvis det ikke virker:
+eller helst, fordi måske ikke virker:
 ```
 sudo apt install python-pytest
 ```
@@ -82,7 +82,7 @@ cat ~/exercism/python/hello-world/README.md
 ```
 Åbn opgaven med 
 ```
-idle3 hello-world/hello-world.py &
+idle3 hello-world/hello_world.py &
 ```
 (husk & (og-tegn), det gør at vi kan bruge terminalen igen med det samme)  
 
@@ -90,7 +90,7 @@ Python-filen indeholder definitionen af funktionen hello. Den skal ændres så d
 
 Kør så testen:  
 ```
-py.test hello-world/hello_world.py
+py.test hello-world/hello_world_test.py
 ```
 Hvis der er fejl, prøver du at rette dem, hvis den melder succes, med noget i retning af:
 ```
@@ -98,7 +98,7 @@ Hvis der er fejl, prøver du at rette dem, hvis den melder succes, med noget i r
 ```
 Nå kan vi `submit`-te opgaven, og hente den næste:
 ```
-exercism submit hello-world/hello-world.py
+exercism submit hello-world/hello_world.py
 ```
 Og henter næste opgave med:
 ```
