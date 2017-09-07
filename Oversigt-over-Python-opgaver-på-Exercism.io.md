@@ -33,22 +33,24 @@ Eksempler på isogrammer:
 * downstream
 Ordet _isograms_ , men er ikke et isogram, fordi s gentages.
 
-Pangram
-Determine if a sentence is a pangram.
+## Pangram
+Bestem, om en sætning er en pangram. En pangram (græsk: παν γράμμα, pan gramma, "hvert bogstav") er en sætning, der bruger hvert bogstav i alfabetet mindst én gang. Den bedst kendte engelske pangram er:
+> The quick brown fox jumps over the lazy dog.
+Det anvendte alfabet består af ASCII tegn a til z inklusive, og er både store og små bogstaver. Input vil ikke indeholde ikke-ASCII-symboler.
 
-Rna Transcription
+## Rna Transcription
 Given a DNA strand, return its RNA complement (per RNA transcription).
 
-Hamming
+## Hamming
 Calculate the Hamming difference between two DNA strands.
 
-Word Count
+## Word Count
 Given a phrase, count the occurrences of each word in that phrase.
 
-Gigasecond
+## Gigasecond
 Calculate the moment when someone has lived for 10^9 seconds.
 
-Bob
+## Bob
 Bob is a lackadaisical teenager. In conversation, his responses are very limited.
 
 Run Length Encoding
