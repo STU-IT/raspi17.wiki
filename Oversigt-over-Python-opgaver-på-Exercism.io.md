@@ -24,8 +24,14 @@ Du lærer at arbejde med:
    - True / False
    - and / or
 
-Isogram
-Determine if a word or phrase is an isogram.
+## Isogram
+Afgør om et ord eller en tekst er et isogram.
+Et isogram (også kendt som et "nonpattern word") er et ord eller en sætning uden at nogen tegn findes mere en én gang.
+Eksempler på isogrammer:
+* lumberjacks
+* background
+* downstream
+Ordet _isograms_ , men er ikke et isogram, fordi s gentages.
 
 Pangram
 Determine if a sentence is a pangram.
