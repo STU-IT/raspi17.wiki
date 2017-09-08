@@ -141,14 +141,95 @@ Han siger 'Fine'. Be that way! " hvis du adresserer ham uden faktisk at sige nog
 
 Han svarer 'Whatever'. til noget andet.
 
+### Læringsmål
+*  if/else
+*  Streng behandling
+
+<http://exercism.io/exercises/python/bob>
+
 ## Run Length Encoding
-Implement run-length encoding and decoding.
+Gennemfør kodning og afkodning af run-length encoding.
+
+Run-length encoding(RLE) er en simpel form for datakomprimering, hvor kørsler (på hinanden følgende dataelementer) erstattes af kun en dataværdi og tælling.
+
+For eksempel kan vi repræsentere de originale 53 tegn med kun 13.
+```
+  "WWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWWWWWWWWWWWWWWB" -> "12WB12W3B24WB" 
+```
+RLE gør det muligt at rekonstruere de originale data, eksakt, fra komprimerede data, hvilket gør det til en tabsfri datakomprimering.
+```
+  "AABCCCDEEEE" -> "2AB3CD4E" -> "AABCCCDEEEE" 
+``` 
+For at gøre opgaven enklere, kan du antage, at den ukrypterede streng kun indeholder bogstaverne A til Z (enten små eller store bogstaver) og mellemrum/linjeskift/tabs (whitespace). Denne tekst-streng, der skal indkodes, vil aldrig indeholde tal. Tal i enkodede data, der skal dekodes, repræsenterer altid antallet af følgende tegn.
+
+### Læringsmål
+*  Streng behandling
+*  loop
+
+<http://exercism.io/exercises/python/run-length-encoding>
 
 ## Meetup
 Calculate the date of meetups.
 
+Beregn datoen for møder.
+
+Typisk møder opstår samme dag i ugen. I denne øvelse vil du tage en beskrivelse af en mødedato og returnere den aktuelle mødedato.
+
+Eksempler på generelle beskrivelser er:
+* den første mandag i januar 2017
+* den tredje tirsdag i januar 2017
+* den onsdagste januar 2017
+* den sidste torsdag i januar 2017
+
+Note that "Monteenth", "Tuesteenth", etc are all made up words. There was a meetup whose members realized that there are exactly 7 numbered days in a month that end in '-teenth'. Therefore, one is guaranteed that each day of the week (Monday, Tuesday, ...) will have exactly one date that is named with '-teenth' in every month.
+
+Given examples of a meetup dates, each containing a month, day, year, and descriptor (first, second, teenth, etc), calculate the date of the actual meetup. For example, if given "First Monday of January 2017", the correct meetup date is 2017/1/2
+
+__
+Bemærk at "Monteenth", "Tuesteenth", osv. Er alle sammensatte ord. 
+Der var et møde, hvis medlemmer indså, at der er nøjagtigt 7 nummererede dage i en måned, der slutter i '-tende'. Derfor er man garanteret, at hver dag i ugen (mandag, tirsdag, ...) vil have nøjagtig en dato, der hedder '-tende' i hver måned.
+
+På grund af eksempler på en mødelokalisering, der hver indeholder en måned, dag, år og deskriptor (første, anden, tiende osv.), Beregnes datoen for den faktiske møde. For eksempel, hvis den er givet "Første mandag i januar 2017", er den korrekte mødedato 2017/1/2
+__
+
+Se mere <http://exercism.io/exercises/python/meetup>
+
 ## Rotational Cipher
 Create an implementation of the rotational cipher, also sometimes called the Caesar cipher.
+
+Opret en implementering af rotations-krypering, også nogle gange kaldet Caesar-krypteringen.
+
+Cæsar-kryptering er et simpelt ciffer-skift, der er baseret på transponering af alle bogstaverne i alfabetet ved hjælp af en heltalsnøgle mellem 0 og 26 . Brug af en nøgle på 0 eller 26 vil altid give samme output på grund af modulær aritmetik. Brevet skiftes for så mange værdier som værdien af ​​nøglen.
+
+Den generelle notation for roterende cifre er ROT + <key> . Den mest almindelige rotationschiffer er ROT13 .
+
+![Ceaesar cipher with ROT13](http://thelivingpearl.com/files/2013/06/wpid-Ciphrdsk-2013-06-3-12-17.gif)
+
+En ROT13 på det latinske alfabet ville være som følger:
+```
+  klartekst:  abcdefghijklmnopqrstuvwxyz 
+  krypttekst: nopqrstuvwxyzabcdefghijklm 
+```
+Det er stærkere end Atbash-krypteringen, fordi det har 27 mulige nøgler og 25 brugbare nøgler.
+
+Ciphertext udskrives i samme formatering som input inklusive mellemrum og tegnsætning.
+
+### Eksempler
+ROT5 `omg` giver `trl`
+ROT0 `c` giver `c`
+ROT26 `Cool` giver `Cool`
+ROT13 `The quick brown fox jumps over the lazy dog.` giver `Gur dhvpx oebja sbk whzcf bire gur ynml qbt.`
+ROT13 `Gur dhvpx oebja sbk whzcf bire gur ynml qbt.` giver `The quick brown fox jumps over the lazy dog.`
+
+### Læringsmål
+* Algebra
+* brug af ord() og char()
+* modulus og %
+* loop
+* strengbehandling
+
+Se mere på <http://exercism.io/exercises/python/rotational-cipher>
+
 ## Difference Of Squares
 Find the difference between the square of the sum and the sum of the squares of the first N natural numbers.
 ## Anagram
