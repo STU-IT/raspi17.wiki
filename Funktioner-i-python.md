@@ -13,6 +13,10 @@ Hentet fra Ben Stephenson's The Python Workbook
       +  <http://www.nyc.gov/html/tlc/html/passenger/taxicab_rate.shtml>
       +  <http://www1.nyc.gov/nyc-resources/service/1271/yellow-taxi-fares>
       +  <https://www.g7.fr/en/paris-taxi-fares>
+*  Exercise 84: Median of Three Values
+   Med vejledende løsning bag i bogen.
+*  Exercise 85: Convert an Integer to its Ordinal Number
+   -  Extra: på dansk
 
 
 
