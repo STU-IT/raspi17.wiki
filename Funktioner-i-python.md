@@ -1,0 +1,18 @@
+# At skrive og bruge funktioner i python
+
+Se disse [slides](https://docs.google.com/a/magnussons.dk/presentation/d/11v-mthnyOxFwo-hcU2eJ2XRRWTYCsMYMGWjm3h2j20E/edit?usp=sharing), som er et uddrag fra Y. Daniel Liang's INTRODUCTION TO PROGRAMMING USING PYTHON.  
+
+Øvelser: 
+Hentet fra Ben Stephenson's The Python Workbook
+*  Exercise 81: Compute the Hypotenuse
+*  Exercise 82:Taxi Fare
+   -  Ekstra opgave: Kan du finde priserne og lave lignende funktioner for København, Stockholm og New York
+      +  <http://taxinaevn.dk/>
+      +  <https://www.transportstyrelsen.se/sv/vagtrafik/Yrkestrafik/Taxi/prisinformation-taxi/>
+      +  <https://www.taxistockholm.se/sv/hjalpcenter/priser/>
+      +  <http://www.nyc.gov/html/tlc/html/passenger/taxicab_rate.shtml>
+      +  <http://www1.nyc.gov/nyc-resources/service/1271/yellow-taxi-fares>
+      +  <https://www.g7.fr/en/paris-taxi-fares>
+
+
+
