@@ -1,7 +1,9 @@
 # Uger
+*  [[Funktioner i python]]
 
 #### uge 36
 *  [[PythonExercism]]
+*  [[Oversigt over Python opgaver på Exercism.io]]
 
 #### uge 35 
 *  [[Lær Python]]  
