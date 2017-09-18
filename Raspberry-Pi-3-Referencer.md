@@ -22,19 +22,27 @@
 ## Styresystemer: 
 [Hent diverse systemer og værktøjer her](https://raspberrypi.dk/downloads/) 
 
-### Android
+### F.eks. Android
 [Sådan installeres Android på Raspberry Pi](https://www.squirrelhosting.co.uk/hosting-blog/hosting-blog-info.php?id=22) 
-
-### Berryboot
-[Berryboot system images](http://berryboot.alexgoldcheidt.com/images/)
-[Instruktioner](https://youtu.be/BGCeLct5SUg)
  
-### Windows 3.11
+### Eller Windows 3.11
 [Windows 3.11](https://developer-blog.net/en/dosbox-on-your-raspberry-pi-2/)  
 [Hent DOSbox](http://files.abandonia.com/extras/Programs/Windows%203%20for%20DOSBox.rar)
  
-**Photo software**  
-[Darktable for Ubuntu](http://tipsonubuntu.com/2016/12/26/install-darktable-2-2-ubuntu-16-04-linux-mint-18/)
+### Multiboot af flere samtidige systemer
+
+## Berryboot Multiboot
+[Berryboot system images](http://berryboot.alexgoldcheidt.com/images/)
+[Instruktioner](https://youtu.be/BGCeLct5SUg)
+
+## NOOBS Dualboot
+[Instruktioner - lidt bøvlede - med links](https://youtu.be/xIxT7dhsOBA)
+
+## Quadboot løsning
+[Instruktioner og diskimages](https://youtu.be/QcagA9THfQo)
+
+### Software 
+[Darktable Photo software for Ubuntu](http://tipsonubuntu.com/2016/12/26/install-darktable-2-2-ubuntu-16-04-linux-mint-18/)
  
 ## Reset SD kort
 _(Hvis den er blevet corrupt eller for lille)_ 
