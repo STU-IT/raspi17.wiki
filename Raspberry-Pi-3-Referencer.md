@@ -1,12 +1,9 @@
 ### Hvad kan man bruge Raspberry Pi til?
-[Hvad er en Raspberry Pi og hvad kan man med den]
-(https://youtu.be/_cviTxswW8c)
+[Hvad er en Raspberry Pi og hvad kan man med den](https://youtu.be/_cviTxswW8c)
 
-[Vi lærer programmering med Python på Raspberry Pi]
-(https://youtu.be/hxGB7LU4i1I)
+[Vi lærer programmering med Python på Raspberry Pi](https://youtu.be/hxGB7LU4i1I)
 
-[Næste trin, hvor vi blander de små computere med programemring og 3D print]
-(https://youtu.be/9Pos9pE8xwU​)
+[Næste trin, hvor vi blander de små computere med programemring og 3D print](https://youtu.be/9Pos9pE8xwU​)
 
 [Hvad vi feks arbejder henimod med computer, Pyhton programmering, og optisk billedgenkendelse]
 (https://youtu.be/BBwEF6WBUQs)
