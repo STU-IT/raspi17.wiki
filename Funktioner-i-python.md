@@ -3,6 +3,9 @@
 Se disse [slides](https://docs.google.com/a/magnussons.dk/presentation/d/11v-mthnyOxFwo-hcU2eJ2XRRWTYCsMYMGWjm3h2j20E/edit?usp=sharing), som er et uddrag fra _Y. Daniel Liang_'s **INTRODUCTION TO PROGRAMMING USING PYTHON**.  
 
 Øvelser: 
+
+**NYT** Jeg er startet på at lave test til opgaverne, i samme stil som exercism.io. Se <https://github.com/STU-IT/flere_python>
+
 Hentet fra _Ben Stephenson_'s **The Python Workbook**
 *  Exercise 81: Compute the Hypotenuse
 *  Exercise 82:Taxi Fare
