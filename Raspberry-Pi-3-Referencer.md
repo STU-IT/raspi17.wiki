@@ -5,8 +5,7 @@
 
 [Næste trin, hvor vi blander de små computere med programemring og 3D print](https://youtu.be/9Pos9pE8xwU​)
 
-[Hvad vi feks arbejder henimod med computer, Pyhton programmering, og optisk billedgenkendelse]
-(https://youtu.be/BBwEF6WBUQs)
+[Hvad vi feks arbejder henimod med computer, Pyhton programmering, og optisk billedgenkendelse](https://youtu.be/BBwEF6WBUQs)
 
 
 ### Raspberry Pi Links 
