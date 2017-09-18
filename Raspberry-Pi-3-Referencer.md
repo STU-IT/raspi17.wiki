@@ -1,4 +1,4 @@
-### Hvad kan man bruge Raspberry Pi til?
+## Hvad kan man bruge Raspberry Pi til?
 [Hvad er en Raspberry Pi og hvad kan man med den](https://youtu.be/_cviTxswW8c)
 
 [Vi lærer programmering med Python på Raspberry Pi](https://youtu.be/hxGB7LU4i1I)
@@ -8,7 +8,7 @@
 [Hvad vi feks arbejder henimod med computer, Pyhton programmering, og optisk billedgenkendelse](https://youtu.be/BBwEF6WBUQs)
 
 
-### Raspberry Pi Links 
+## Raspberry Pi Links 
 [Gaven MacDonald giver god og generel Raspberry Pi undervisning](https://www.youtube.com/channel/UCfMxbH6WR35780HqCw7eDiA) 
  
 [TechErudio giver ligeledes god og generel Raspberry Pi undervisning](https://www.youtube.com/playlist?list=PLsa31gkyINsly6N_usaeHrtDPYnwxO-1Y)
@@ -29,19 +29,19 @@
 [Windows 3.11](https://developer-blog.net/en/dosbox-on-your-raspberry-pi-2/)  
 [Hent DOSbox](http://files.abandonia.com/extras/Programs/Windows%203%20for%20DOSBox.rar)
  
-### Multiboot af flere samtidige systemer
+## Multiboot af flere samtidige systemer
 
-## Berryboot Multiboot
+### Berryboot Multiboot
 [Berryboot system images](http://berryboot.alexgoldcheidt.com/images/)
 [Instruktioner](https://youtu.be/BGCeLct5SUg)
 
-## NOOBS Dualboot
+### NOOBS Dualboot
 [Instruktioner - lidt bøvlede - med links](https://youtu.be/xIxT7dhsOBA)
 
-## Quadboot løsning
+### Quadboot løsning
 [Instruktioner og diskimages](https://youtu.be/QcagA9THfQo)
 
-### Software 
+## Software 
 [Darktable Photo software for Ubuntu](http://tipsonubuntu.com/2016/12/26/install-darktable-2-2-ubuntu-16-04-linux-mint-18/)
  
 ## Reset SD kort
