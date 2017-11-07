@@ -1,0 +1,3 @@
+gemte links...
+https://www.htpcbeginner.com/setup-plex-server-with-raspberry-pi-3/
+https://www.htpcbeginner.com/usb-drive-for-storage-on-diet-pi/
